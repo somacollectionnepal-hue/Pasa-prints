@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Passa prints - Custom Print on Demand",
+  "description": "A modern, AI-powered print-on-demand platform where users can design custom apparel and lifestyle products using generative AI and real-time editing tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
